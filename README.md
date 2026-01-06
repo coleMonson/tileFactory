@@ -1,2 +1,2 @@
 # TileFactory
-CS 428 Group Project
+A web-based clone of the board game Azul

@@ -1,0 +1,14 @@
+{
+  "name": "tile-factory-back-end",
+  "version": "1.0.0",
+  "description": "CS428 project backend",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Calvin Fischer, Cameron Haar, Cole Monson, David ....",
+  "license": "ISC",
+  "dependencies": {
+    "aws-sdk": "^2.1063.0"
+  }
+}

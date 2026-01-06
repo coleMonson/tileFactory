@@ -1,0 +1,33 @@
+exports.format200req = function format200req(body) {
+    return {
+        statusCode: 200,
+        headers: {
+            "Access-Control-Allow-Headers" : "Content-Type",
+            "Access-Control-Allow-Origin": "*",
+            "Access-Control-Allow-Methods": "OPTIONS,POST,GET"
+        },
+        statusDescription: "200 OK",
+        isBase64Encoded: false,
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body
+    }
+}
+
+exports.formatReq = function formatReq(body, statusCode) {
+    return {
+        statusCode: statusCode,
+        headers: {
+            "Access-Control-Allow-Headers" : "Content-Type",
+            "Access-Control-Allow-Origin": "*",
+            "Access-Control-Allow-Methods": "OPTIONS,POST,GET"
+        },
+        statusDescription: "200 OK",
+        isBase64Encoded: false,
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body
+    }
+}
